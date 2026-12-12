@@ -51,9 +51,9 @@ BIO = "I build AI systems that don’t fall over, from autonomous agents to cali
 SITE = "portfolio-soumyadip.vercel.app"
 
 FEATURED = [  # (repo, display name, one line or None for the GitHub description)
-    ("Nova", "Nova", "Autonomous GPT-5.1 agent that turns a plain description into a working Next.js app."),
-    ("reposcribe", "RepoScribe", "Ask questions about any repo, get a scored review, and open reviewed fix pull requests."),
-    ("stroke-prediction-system-ai-ml", "NeuroPredict", "Calibrated stroke-risk model behind an interactive React front end."),
+    ("Nova", "Nova", "Multi-agent AI app builder (OpenAI, Claude, Gemini) with Playwright QA, remote MCP, and <1% failures."),
+    ("reposcribe", "RepoScribe", "Source-checked repo Q&A and safe ai-fix PRs backed by 343 unit and 160 browser tests."),
+    ("stroke-prediction-system-ai-ml", "NeuroPredict", "Calibrated stroke-risk screener (0.84 ROC-AUC, 84% recall) over a shared Flask/React pipeline."),
     ("verus-deepfake-detector", "Verus", "Face-focused deepfake detection with GenD CLIP and an evaluation workflow."),
 ]
 

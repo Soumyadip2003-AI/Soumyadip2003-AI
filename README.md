@@ -11,8 +11,8 @@
 </p>
 
 <p>
-<a href="https://github.com/Soumyadip2003-AI/Nova"><img src="cards/repo-nova.svg" width="49.5%" alt="Nova: autonomous GPT-5.1 agent that turns a plain description into a working Next.js app."></a>
-<a href="https://reposcribe.dev"><img src="cards/repo-reposcribe.svg" width="49.5%" alt="RepoScribe: ask questions about any repo, get a scored review, and open reviewed fix pull requests."></a>
-<a href="https://github.com/Soumyadip2003-AI/stroke-prediction-system-ai-ml"><img src="cards/repo-stroke-prediction-system-ai-ml.svg" width="49.5%" alt="NeuroPredict: calibrated stroke-risk model behind an interactive React front end."></a>
+<a href="https://github.com/Soumyadip2003-AI/Nova"><img src="cards/repo-nova.svg" width="49.5%" alt="Nova: multi-agent AI app builder (OpenAI, Claude, Gemini) with Playwright QA, remote MCP, and <1% failures."></a>
+<a href="https://reposcribe.dev"><img src="cards/repo-reposcribe.svg" width="49.5%" alt="RepoScribe: source-checked repo Q&A and safe ai-fix PRs backed by 343 unit and 160 browser tests."></a>
+<a href="https://github.com/Soumyadip2003-AI/stroke-prediction-system-ai-ml"><img src="cards/repo-stroke-prediction-system-ai-ml.svg" width="49.5%" alt="NeuroPredict: calibrated stroke-risk screener (0.84 ROC-AUC, 84% recall) over a shared Flask/React pipeline."></a>
 <a href="https://github.com/Soumyadip2003-AI/verus-deepfake-detector"><img src="cards/repo-verus-deepfake-detector.svg" width="49.5%" alt="Verus: face-focused deepfake detection with GenD CLIP and an evaluation workflow."></a>
 </p>
